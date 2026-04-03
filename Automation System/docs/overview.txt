@@ -1,0 +1,14 @@
+Project: Automation System
+
+Description:
+This project is designed to automate multiple tasks efficiently.
+
+Architecture:
+- Modular structure
+- Service-based design
+- Scalable for future concurrency
+
+Future Scope:
+- Add concurrency (multi-tasking)
+- Add performance optimization
+- Add caching and monitoring
